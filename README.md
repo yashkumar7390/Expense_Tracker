@@ -51,4 +51,4 @@ The app creates `expenses.txt` in the current folder after the first successful 
 
 Replace this placeholder with the URL of your dedicated GitHub repository before submission.
 
-`https://github.com/YOUR-USERNAME/task-2-expense-tracker`
+https://github.com/yashkumar7390/Expense_Tracker
